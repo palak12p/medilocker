@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "586728514562",
+    "project_id": "medilocker-4e916",
+    "storage_bucket": "medilocker-4e916.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:586728514562:android:4d0051c82238c3bef3f31b",
+        "android_client_info": {
+          "package_name": "com.example.medilocker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "586728514562-pha732hed0c2gpum3rn7rpufl0oqcioq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.medilocker",
+            "certificate_hash": "5e7c3bcfed4661cdeaf081c54f7bd7687f8661c4"
+          }
+        },
+        {
+          "client_id": "586728514562-8d2sdni6mmvdt67h51l0ekjc7qo8826d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXaDnOmKQeeTbOHDabquFSNU9zMu2jOzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "586728514562-8d2sdni6mmvdt67h51l0ekjc7qo8826d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
