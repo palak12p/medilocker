@@ -180,3 +180,12 @@ service firebase.storage {
 - OCR currently runs on image files. PDFs are uploaded and organized, but not OCR-processed by this version.
 - If no AI API key is set, the app falls back to a basic local preview summary.
 - Use a real generated `firebase_options.dart` before production deployment.
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/26e9c08d-2106-4697-8cb8-015c28864f0f" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/e7872961-4df3-4ecb-86c6-bbc0e0abce00" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/1baae402-2296-4e79-875d-11755869e995" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/02aed7b2-cac8-449a-b6d4-8f358ea75256" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/849abfef-83dd-4d14-8e66-f20e0d80cff8" />
+
+
+
+
